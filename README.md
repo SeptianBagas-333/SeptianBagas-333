@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hi lol
+# Student in uni Sebelas Maret
 
 <!--
 **SeptianBagas-333/SeptianBagas-333** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
